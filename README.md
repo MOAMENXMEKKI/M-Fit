@@ -22,6 +22,6 @@ The APK is the release-signed build, so it installs over earlier versions withou
 
 ## Builds / الإصدارات
 
-This repo carries the release builds and their notes. The source is being pushed separately. / المستودع ده فيه الإصدارات وملاحظاتها. الكود هيترفع لوحده.
+This repo carries the release builds and their notes. The full source is attached to the release as `M-Fit-source.zip`. / المستودع ده فيه الإصدارات وملاحظاتها، والكود كامل مرفق مع الإصدار في ملف `M-Fit-source.zip`.
 
 Package: `com.meead.gym`
